@@ -1,17 +1,15 @@
-# AI in IT operations notes
+# AI in IT operations: does it remove work?
 
-Questions and evaluation material for bounded AI use cases in IT operations.
+Consider two teams that use different labels for the same incidents. Before building a classifier for each queue, I would ask whether they can agree on one set of categories and a single routing rule. That gives us a baseline for deciding whether a model adds anything.
 
-## Start here
-- [AI pilot evaluation template](templates/ai-evaluation.md)
+## Evaluate a specific task
 
-## Notes
-- [Where AI may help](where-ai-helps-today.md)
-- [What to leave alone](what-to-leave-alone.md)
-- [Operating model questions](operating-model-for-ai-in-ops.md)
+Use the **[pilot evaluation template](templates/ai-evaluation.md)** to compare the current process with an alternative. Include the time people spend checking and correcting the output. Record who can stop the pilot and how the team continues working if the tool is unavailable.
 
-The emphasis is on defining a task, evaluating the result and accounting for verification effort. Examples are hypotheses to test, not claims of measured production benefits.
+- [Where AI may help](where-ai-helps-today.md): candidate tasks worth testing.
+- [What to leave alone](what-to-leave-alone.md): boundaries for a first pilot.
+- [Operating model questions](operating-model-for-ai-in-ops.md): responsibility for data, changes and ongoing support.
 
-These are personal notes on an area I am exploring, with an emphasis on evaluation before wider use.
+These are personal working notes and hypotheses, not claims of measured production benefits.
 
-Text and templates are licensed under [CC BY 4.0](LICENSE).
+[Christian Zielinski](https://czielinski.de/) · [CC BY 4.0](LICENSE)
