@@ -1,15 +1,17 @@
-# AI in IT operations: does it remove work?
+# Trying AI in IT operations
 
-Consider two teams that use different labels for the same incidents. Before building a classifier for each queue, I would ask whether they can agree on one set of categories and a single routing rule. That gives us a baseline for deciding whether a model adds anything.
+Suppose two teams use different names for the same kind of incident. A model could learn to route the tickets. The teams might also agree on a common category and a routing rule. I’d want to know how well the rule works before paying for the model.
 
-## Evaluate a specific task
+## Planning a trial
 
-Use the **[pilot evaluation template](templates/ai-evaluation.md)** to compare the current process with an alternative. Include the time people spend checking and correcting the output. Record who can stop the pilot and how the team continues working if the tool is unavailable.
+The [evaluation template](templates/ai-evaluation.md) gives you a place to record how the team handles the task today and what you’re comparing it with. If an engineer spends ten minutes correcting an incident summary, those minutes belong in the result.
 
-- [Where AI may help](where-ai-helps-today.md): candidate tasks worth testing.
-- [What to leave alone](what-to-leave-alone.md): boundaries for a first pilot.
-- [Operating model questions](operating-model-for-ai-in-ops.md): responsibility for data, changes and ongoing support.
+I’d agree up front who can stop the trial and how the team will keep working without the tool.
 
-These are personal working notes and hypotheses, not claims of measured production benefits.
+- [Candidate tasks](where-ai-helps-today.md)
+- [Tasks I’d leave alone for now](what-to-leave-alone.md)
+- [Who looks after the service](operating-model-for-ai-in-ops.md)
+
+These notes describe trials I’d consider. They don’t report production results.
 
 [Christian Zielinski](https://czielinski.de/) · [CC BY 4.0](LICENSE)
